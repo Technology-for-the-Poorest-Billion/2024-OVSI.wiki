@@ -42,7 +42,7 @@ https://datasheets.raspberrypi.com/picow/pico-w-datasheet.pdf , Accessed: (03/06
 
 ### Circuit setup schematic
 
-<img src="Assets/circuit_diagram.png" alt="Circuit diagram" width="800"/>
+[[https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/circuit_diagram.png]]
 
 The microphone is shown attached to the breadboard for the purpose of the schematic, but tests were run with it inside a separate casing but still wired to the pico with the connections as shown. The casing is shown in later sections.
 
@@ -57,7 +57,7 @@ In order to run tests reproducibly and to be able to quickly mount and dismount 
 As seen in [testing](</3. final_output/5_testing_results/>), initial microphone tests were not promising for differentiating between concentrator sound and background noise. In order to rectify this, a solution was required to isolate the concentrator noise and exclude external noise. 
 To do this as a rapid prototype, the sensor was taped to the inside of a box with a hole facing the concentrator. The box was then filled with foam to exclude external noise. The setup is shown below with the box open for aid of visualisation:
 
-<img src="Assets/Foam_fill.png" alt="Microphone noise isolation" width="300"/>
+[[https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Foam_fill.png]]
 
 The data for the success of this setup is shown in the `5_testing_results` section.
 
@@ -74,6 +74,7 @@ They are both on the upper end of the price range, but the Philips concentrator 
 
 ### Final Setup 
 
-<img src="Assets/Blue.jpeg" alt="Final setup on EverFlo" width="500"/>
+[[https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Blue.jpeg]]
+
 
 The micro usb is connected to a laptop which uses Thonny to code the Raspberry Pi Pico WH, and Python to read the accelerometer and microphone outputs through the serial port.
