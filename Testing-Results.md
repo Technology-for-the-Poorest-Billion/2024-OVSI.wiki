@@ -12,7 +12,7 @@ In order to test the robustness of the accelerometer sensor we recorded the acce
 - measuring the output when the concentrator is turned off but there is external noise from walking, talking, rolling a trolley and other noises from the Dyson Centre workshop
 - measuring the output when the concentrator is turned off, but it has been left on an uneven slope
 
-Each of these tests were performed firstly with the accelerometer on the black oxygen concentrator and using the blue concentrator to make noise in the other tests. Then they were performed with the accelerometer on the blue concentrator and the black concentrator was used to make noise. The exact models of the two concentrators can be found in the `hardware_and_circuitry.md` file.
+Each of these tests were performed firstly with the accelerometer on the black oxygen concentrator and using the blue concentrator to make noise in the other tests. Then they were performed with the accelerometer on the blue concentrator and the black concentrator was used to make noise. The exact models of the two concentrators can be found in the [Hardware and Circuitry](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Hardware-and-Circuitry) page.
 
 In order to present the results, a 1000 reading (i.e. roughly 10 seconds) rolling mean and standard deviation were recorded throughout the duration of the 120 second test. In order to assess how well these measures can determine whether or not the concentrator is turned on or off, the charts below show the smallest readings of mean and standard deviation that were recorded over the duration of the test for the 'concentrator on' case, and then the largest readings of mean and standard deviation for the other noisy test cases.
 
@@ -48,7 +48,7 @@ Figure 4 below shows each the four tests above run under two different condition
 - the microphone attached to the concentrator with no external casing
 - the microphone attached to the concentrator when surrounded by a cardboard box filled with sponge foam
 
-The set-up and explanation of the sponge foam as noise isolation can be found in the `hardware_and_circuitry.md` file.
+The set-up and explanation of the sponge foam as noise isolation can be found in the [Hardware and Circuitry](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Hardware-and-Circuitry) page.
 
 The y-axis on Figure 4 is measured as a percentage of the maximum reading that the microphone is capable of receiving. The size of the bars themselves represent the mean noise level over the duration of the 60 second tests.
 
@@ -61,7 +61,7 @@ It is clear from Figure 4 that without any surrounding casing to eliminate the e
 
 # Combined Sensor Testing
 
-Once the testing of the individual sensors had been completed as shown in `accelerometer_tests.md` and `microphone_tests.md`, we combined the sensors to create one complete circuit as shown in `hardware_and_circuitry.md`.
+Once the testing of the individual sensors had been completed, we combined the sensors to create one complete circuit as shown in [Hardware and Circuitry](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Hardware-and-Circuitry).
 
 We then performed further testing to see how we could use the sensors to determine whether or not the concentrator was running. The three pieces information that were being calculated were:
 - The 10s rolling mean of the accelerometer magnitude
@@ -83,7 +83,7 @@ The data from the tests that were run over a 60 second time period were plotted 
 
 **Figure 5:** 3D scatter plot showing the datapoints from the various test scenarios.
 
-Figure 5 itself cannot be used to interpret the data as it shows a 3d space on a 2d screen. However, it should help to understand the following discussion points from testing. In order to traverse the 3d space the data is included in the `test_data/combined_sensor_tests` folder and the code to run it is included in the `code/combined_sensors_code/3d_plot_past_data.py` file.
+Figure 5 itself cannot be used to interpret the data as it shows a 3d space on a 2d screen. However, it should help to understand the following discussion points from testing. In order to traverse the 3d space the [test data](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/5.%20test_data_sets)is can be found in the GitHub repository and the code to run can be found [here](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/4.%20code/combined_sensors_code/python_code_read_from_serial/3dplot_pastdata.py)
 
 Once all of the data was plotted in the 3d space it was possible to investigate how the different sources of noise would occupy the space. It became quickly apparent that it was possible to separate all of the noise sources from the 'on' case by setting a threshold for each of the three axes, which all had to be met at the same time to show that the concentrator was running. These thresholds have been plotted on the scatter plot as planes.
 
