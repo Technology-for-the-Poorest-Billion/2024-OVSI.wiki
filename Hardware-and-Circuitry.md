@@ -74,6 +74,6 @@ They are both on the upper end of the price range, but the Philips concentrator 
 
 ### Final Setup 
 
-![blue](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Blue.jpeg)
+<img src="https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Blue.jpeg" alt="Blue Image" width="300">
 
 The micro usb is connected to a laptop which uses Thonny to code the Raspberry Pi Pico WH, and Python to read the accelerometer and microphone outputs through the serial port.
