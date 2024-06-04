@@ -86,7 +86,6 @@ def vu_meter(mic_amp):
     max_val = 3000 # Adjust this value based on the maximum expected amplitude
 
     # Map the mic peak-to-peak amplitude to a volume unit between 0 and 10.
-    # Amplitude is used instead of voltage to give a larger (and more accurate) range for the map function.
     fill = (mic_amp - min_val) * 10 / (max_val - min_val)
     fill = max(0, min(fill, 10))  # Ensure the value is within 0-10 range
 
