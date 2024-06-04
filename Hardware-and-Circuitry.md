@@ -57,7 +57,7 @@ In order to run tests reproducibly and to be able to quickly mount and dismount 
 As seen in [testing](</3. final_output/5_testing_results/>), initial microphone tests were not promising for differentiating between concentrator sound and background noise. In order to rectify this, a solution was required to isolate the concentrator noise and exclude external noise. 
 To do this as a rapid prototype, the sensor was taped to the inside of a box with a hole facing the concentrator. The box was then filled with foam to exclude external noise. The setup is shown below with the box open for aid of visualisation:
 
-[[https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Foam_fill.png]]
+<img src="https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/circuit_diagram.png" alt="Circuit Diagram" width="300">
 
 The data for the success of this setup is shown in the `5_testing_results` section.
 
