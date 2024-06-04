@@ -50,16 +50,16 @@ The microphone is shown attached to the breadboard for the purpose of the schema
 
 ### Breadboard attachment
 
-In order to run tests reproducibly and to be able to quickly mount and dismount the breadboard for alteration, we designed custom clips. These were 3D printed from PLA filament after SolidWorks modelling. The STL file for the [clip](</3. final_output/2_hardware_and_circuitry/Assets/clip.STL>) is shown in the Assets folder. Two clips were used per concentrator, superglued to a flat surface of the plastic casing. See [further considerations](</3. final_output/4_further_considerations/>) for how this can be improved.
+In order to run tests reproducibly and to be able to quickly mount and dismount the breadboard for alteration, we designed custom clips. These were 3D printed from PLA filament after SolidWorks modelling. The STL file for the [clip](</3. final_output/2_hardware_and_circuitry/Assets/clip.STL>) is shown in the Assets folder. Two clips were used per concentrator, superglued to a flat surface of the plastic casing. See [Future Work](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Future-Work) for how this can be improved.
 
 ### Sound isolation for microphone sensor
 
-As seen in [testing](</3. final_output/5_testing_results/>), initial microphone tests were not promising for differentiating between concentrator sound and background noise. In order to rectify this, a solution was required to isolate the concentrator noise and exclude external noise. 
+As seen in [Testing Results](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Testing-Results), initial microphone tests were not promising for differentiating between concentrator sound and background noise. In order to rectify this, a solution was required to isolate the concentrator noise and exclude external noise. 
 To do this as a rapid prototype, the sensor was taped to the inside of a box with a hole facing the concentrator. The box was then filled with foam to exclude external noise. The setup is shown below with the box open for aid of visualisation:
 
 <img src="https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/Foam_fill.png" alt="foam" width="300">
 
-The data for the success of this setup is shown in the `5_testing_results` section.
+The data for the success of this setup is shown in the [Testing Results](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Testing-Results) section.
 
 # Concentrator testing
 
