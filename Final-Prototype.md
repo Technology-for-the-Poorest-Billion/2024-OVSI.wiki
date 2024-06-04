@@ -4,7 +4,7 @@ Work completed by: Alex Beeston and Harry Antill
 
 # Final Prototype Demonstration
 
-Following prior testing as documented in `5_testing_results`, we had decided that our monitoring system would use a threshold-based system, whereby all three thresholds have to be met in order to signal that the concentrator is running. These three thresholds are related to:
+Following prior testing as documented in [Testing Results](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Testing-Results), we had decided that our monitoring system would use a threshold-based system, whereby all three thresholds have to be met in order to signal that the concentrator is running. These three thresholds are related to:
 - a 10 second rolling mean of the accelerometer magnitude
 - a 10 second rolling standard deviation of the accelerometer magnitude
 - a 10 second rolling mean of the microphone magnitude
@@ -46,8 +46,8 @@ Finally, Figure 5 shows an example of one of the worst-case scenario noise tests
 
 **Figure 5:** Screenshot of prototype when the oxygen concentrator is turned off and the thresholds have been correctly set, but the concentrator has been left on uneven ground and there is noise from another nearby concentrator.
 
-Throughout all of the various tests that have been performed (as can be found in the `5_testing_results` folder), this threshold system proved to be robust against most sources of external noise that we were able to simulate in the Dyson Centre workshop.
+Throughout all of the various tests that have been performed (as can be found in the [Testing Results](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Testing-Results) folder), this threshold system proved to be robust against most sources of external noise that we were able to simulate in the Dyson Centre workshop.
 
 It is important, however, that further tests are performed under the conditions that this device would actually be used, in order to see what level of precision and reliability it can achieve.
 
-Further considerations for both the refinement and improvement of this prototype can be found in the `4_further_considerations` folder. 
+Further considerations for both the refinement and improvement of this prototype can be found in the [Future Work](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Future-Work) folder. 
