@@ -21,5 +21,5 @@ Whilst this Wiki only documents the parts of the project relating to the final o
 3. [Final Output](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/3.%20final_output) contains documentation of the project output which are also the handover notes for the project partner OVSI, which follows the same structure as this Wiki.
 4. [Code](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/4.%20code) contains all code used throughout the project. It has folders for both the Micropython code used with a Pi Pico and the Python code for reading the output from various sensors through the serial port.
 5. [Test Data}(https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/5.%20test_data_sets) contains all of the datasets and results from any testing that we performed.
-6. [www](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/www) contains the markdown documents which are converted into HTML for our website, which can be accessed [here](https://technology-for-the-poorest-billion.github.io/2024-OVSI/)
+6. [www](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/tree/main/www) contains the markdown documents which are converted into HTML for our website, which can be accessed [here](https://technology-for-the-poorest-billion.github.io/2024-OVSI/).
 
