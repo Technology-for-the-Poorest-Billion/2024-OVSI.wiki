@@ -50,7 +50,7 @@ The microphone is shown attached to the breadboard for the purpose of the schema
 
 ### Breadboard attachment
 
-In order to run tests reproducibly and to be able to quickly mount and dismount the breadboard for alteration, we designed custom clips. These were 3D printed from PLA filament after SolidWorks modelling. The STL file for the [clip](</3. final_output/2_hardware_and_circuitry/Assets/clip.STL>) is shown in the Assets folder. Two clips were used per concentrator, superglued to a flat surface of the plastic casing. See [Future Work](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Future-Work) for how this can be improved.
+In order to run tests reproducibly and to be able to quickly mount and dismount the breadboard for alteration, we designed custom clips. These were 3D printed from PLA filament after SolidWorks modelling. The STL file for the [clip](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/2_hardware_and_circuitry/Assets/clip.STL) is shown in the Assets folder. Two clips were used per concentrator, superglued to a flat surface of the plastic casing. See [Future Work](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Future-Work) for how this can be improved.
 
 ### Sound isolation for microphone sensor
 
