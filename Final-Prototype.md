@@ -18,7 +18,7 @@ The below figures now run through an example test of the monitoring system. The 
 
 Figure 1 shows a screenshot of the output when the device has just been turned on. The concentrator it is attached to is turned off, and there is only quiet background noise. The thresholds shown are presets based off typical concentrator characteristics, but they have not been calibrated to the particular concentrator. The screen is red showing that the device is recording the concentrator as being turned off.
 
-<img src="assets/off_red.png" alt="prototype_start_up_page" width="800"/>
+[[https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/blob/main/3.%20final_output/1_prototype_demonstration/assets/off_red.png]]
 
 **Figure 1:** Screenshot of prototype when the oxygen concentrator is turned off and there is no noise.
 
