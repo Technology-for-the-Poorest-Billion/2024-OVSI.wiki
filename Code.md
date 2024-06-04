@@ -4,6 +4,7 @@ Work completed by: Alex Beeston
 
 # Raspberry Pi Pico Code
 
+This is the MicroPython code that is used on the Raspberry Pi Pico WH to run the final prototype. It takes the outputs from the sensors (as described in the [Hardware and Circuitry](https://github.com/Technology-for-the-Poorest-Billion/2024-OVSI/wiki/Hardware-and-Circuitry) page) and returns the magnitude of the accelerometer output, and the reading of the microphone on a scale of 0-10 which represents that range of noise readings that the microphone is capable of reading. The outputs are returned every 10ms. Calibration can be performed using calibration code at the bottom of this page.
 ```
 from machine import Pin, I2C, ADC
 import utime
